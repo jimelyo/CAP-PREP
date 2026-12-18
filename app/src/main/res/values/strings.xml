@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">CAP PREP</string>
+    <string name="home_subtitle">Exámenes oficiales de 100 preguntas</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_topics">Objetivos</string>
+    <string name="nav_history">Historial</string>
+    <string name="hero_badge">FORMATO OFICIAL · 75 COMÚN + 25 ESP.</string>
+    <string name="hero_title">Prepara tu Certificado de Aptitud Profesional</string>
+    <string name="hero_cta">Empezar examen de 100</string>
+    <string name="mode_immediate">Inmediata</string>
+    <string name="mode_immediate_desc">Muestra la solución y explicación tras cada respuesta</string>
+    <string name="mode_deferred">Al finalizar</string>
+    <string name="mode_deferred_desc">Como el examen real: corrige todo al terminar</string>
+    <string name="specialty_goods">Mercancías</string>
+    <string name="specialty_passengers">Viajeros</string>
+    <string name="action_finish_exam">Finalizar y corregir</string>
+    <string name="action_next">Siguiente</string>
+    <string name="action_prev">Anterior</string>
+    <string name="action_back">Volver</string>
+</resources>

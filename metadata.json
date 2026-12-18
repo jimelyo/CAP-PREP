@@ -1,0 +1,6 @@
+{
+  "name": "CAP PREP",
+  "description": "Simulador de exámenes CAP oficiales (8.655 preguntas marzo 2026): examen de 100 preguntas (75 comunes + 25 especialidad, mínimo 1 por objetivo), ampliación de 25, corrección inmediata o al finalizar y tema claro/oscuro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
