@@ -59,48 +59,11 @@ El APK compilado está incluido directamente en el repositorio para instalación
 
 ---
 
-## Arquitectura del proyecto
+###🚨📢🔔⚠️  Aviso  🚨📢🔔⚠️
 
-Pensada para facilitar una futura versión para **iPhone (iOS)** mediante **Kotlin Multiplatform** o **SwiftUI**:
-
-```text
-app/src/main/
-├── assets/
-│   └── cap_questions.json          # Banco oficial completo (UTF-8, portable a iOS)
-├── java/com/example/
-│   ├── domain/CapModels.kt         # Modelos, generador (75+25 / 25) y puntuación en Kotlin puro
-│   ├── data/
-│   │   ├── QuestionAssetLoader.kt  # Carga en streaming con JsonReader (bajo consumo de RAM)
-│   │   ├── ExamDao.kt              # Room DAO (historial, fallos y guardadas)
-│   │   ├── ExamDatabase.kt         # Base de datos SQLite local
-│   │   └── CapRepository.kt        # Repositorio de datos
-│   ├── ui/
-│   │   ├── state/CapViewModel.kt   # Estado reactivo, temporizador y preferencia de tema
-│   │   ├── theme/                  # Paleta azul marino + esmeralda (claro y oscuro)
-│   │   ├── components/             # Mapa de preguntas, diálogos y selector de tema
-│   │   └── screens/                # Home, Topics, Exam, Result, Review, History
-│   └── MainActivity.kt             # Shell adaptable y edge-to-edge
-└── test/java/com/example/
-    └── CapExamBuilderTest.kt       # Tests unitarios (75+25, cobertura por objetivo, puntuación)
-```
-
----
-
-## Compilar y ejecutar pruebas
-
-```bash
-# Ejecutar pruebas unitarias del generador y la puntuación
-./gradlew :app:testDebugUnitTest --tests "com.example.CapExamBuilderTest"
-
-# Compilar APK debug
-./gradlew :app:assembleDebug
-```
-
-El APK generado queda en `app/build/outputs/apk/debug/app-debug.apk` (copia publicada en `public/CAP_PREP.apk`).
-
----
+# Las preguntas publicadas por el Ministerio de Transportes tienen solo efectos informativos y pueden ser revisadas o ampliadas. Esta aplicación es una herramienta de estudio no oficial.
 
 ## Fuente de datos
 
-Preguntas procedentes del portal público del Ministerio de Transportes y Movilidad Sostenible (edición marzo 2026):  
+**Preguntas procedentes del portal público del Ministerio de Transportes y Movilidad Sostenible (edición marzo 2026):**
 https://www.transportes.gob.es/transporte-terrestre/examenes-y-formacion/examenes-de-formacion-de-conductores-profesionales-cap
