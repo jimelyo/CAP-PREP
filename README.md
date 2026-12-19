@@ -16,10 +16,10 @@
 
 El APK compilado está incluido directamente en el repositorio para instalación rápida en Android:
 
-- **[`public/CAP_PREP.apk`](./public/CAP_PREP.apk)** (~32 MB · firma debug para instalación directa)
+- **[`public/CAP_PREP.apk`](./public/CAP_PREP.apk)** (~21 MB · v1.0.4 · firma debug para instalación directa)
 
 > **Instalación en Android:** descarga `CAP_PREP.apk`, ábrelo y permite la instalación desde orígenes desconocidos cuando el sistema lo solicite.  
-> **Nota para GitHub Releases:** también puedes publicarlo en la pestaña *Releases* del repositorio ejecutando `gh release create v1.0 public/CAP_PREP.apk --title "CAP PREP v1.0"`.
+> **Nota para GitHub Releases:** el repositorio incluye el flujo automático [`.github/workflows/release.yml`](./.github/workflows/release.yml) para publicar `public/CAP_PREP.apk` en *Releases* al crear el tag `v1.0.4` (o manualmente desde la pestaña *Actions*). También puedes crearlo por CLI con `gh release create v1.0.4 public/CAP_PREP.apk --title "CAP PREP v1.0.4"`.
 
 ---
 
