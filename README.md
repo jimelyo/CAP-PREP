@@ -59,7 +59,7 @@ El APK compilado está incluido directamente en el repositorio para instalación
 
 ---
 
-###🚨📢🔔⚠️  Aviso  🚨📢🔔⚠️
+###🚨📢🔔⚠️  Aviso  🚨📢🔔⚠️.
 
 # Las preguntas publicadas por el Ministerio de Transportes tienen solo efectos informativos y pueden ser revisadas o ampliadas. Esta aplicación es una herramienta de estudio no oficial.
 
